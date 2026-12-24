@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Udit Thakur</title>
+<meta name="claude:search" content="A draft personal portfolio website for Udit Thakur. A pixel-art snow peak over a lake with a day and night switch leads up through clouds to the stars, with background, mini-games and contact sections. Details are placeholders until filled in.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Inter:wght@400;500&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f3eee2;--mute:#a9b0c6;--line:#ffffff24;--acc:#ffb86b;--serif:Fraunces,Georgia,serif;--mono:'Space Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:#0b0f24;color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 14px}
+button:hover{border-color:var(--acc)}:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+h2{font:500 clamp(34px,6vw,58px)/1.05 var(--serif);margin:6px 0 34px}em{color:var(--acc);font-weight:400}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}.kick{font:12px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+#hero{position:relative;height:100vh;height:100svh;min-height:540px}
+#sky{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;display:block}
+.title{position:absolute;top:9%;width:100%;text-align:center;padding:0 16px;text-shadow:0 2px 0 #0007}
+.title h1{font:500 clamp(46px,10vw,108px)/1 var(--serif)}
+.title p{font:14px var(--mono);margin-top:12px}.title .ph{color:inherit;border:0}
+.title nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.title nav a,#mode{font:12px var(--mono);text-decoration:none;background:#0b0f24cc;border:1px solid var(--line);border-radius:6px;padding:9px 14px;text-shadow:none;color:#f3eee2}
+.title nav a:hover{border-color:var(--acc)}
+#mode{position:absolute;right:16px;top:16px}
+#alt{position:fixed;right:10px;bottom:10px;z-index:5;font:11px var(--mono);background:#0b0f24d9;border:1px solid var(--line);border-radius:6px;padding:5px 9px}
+</style>
+<header id="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <button id="mode" type="button">☀ wake the sun</button>
+  <div class="title">
+    <p>hi, I'm</p>
+    <h1>Udit <em>Thakur.</em></h1>
+    <p id="role"></p>
+    <nav aria-label="Sections"><a href="#base">01 base camp</a><a href="#cloud">02 cloud deck</a><a href="#summit">03 summit</a></nav>
+  </div>
+</header>
+<div id="alt" aria-hidden="true">ALT 0 m</div>
+
+<style>
+#base{background:#1d2a2a;padding:100px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:44px}
+h3{font:500 22px var(--serif);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:6px}
+.item{position:relative;padding:16px 0 16px 22px;border-left:2px dashed var(--line)}
+.item::before{content:"";position:absolute;left:-6px;top:25px;width:10px;height:10px;background:var(--acc)}
+.item small{display:block;font:12px var(--mono);color:var(--mute)}
+.ph{color:var(--mute);border-bottom:1px dashed var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.chips span{font:13px var(--mono);border:1px solid var(--line);border-radius:4px;padding:5px 10px}
+.about{font:400 clamp(19px,2.6vw,25px)/1.5 var(--serif);max-width:720px;margin-bottom:46px}
+</style>
+<section id="base"><div class="wrap">
+  <p class="kick">01 — Base camp</p>
+  <h2>The story <em>so far.</em></h2>
+  <p class="about" id="about"></p>
+  <div class="cols">
+    <div><h3>Experience</h3><div id="exp"></div></div>
+    <div><h3>Education</h3><div id="edu"></div><h3 style="margin-top:34px">Toolkit</h3><div class="chips" id="skills"></div></div>
+  </div>
+</div></section>
+
+<style>
+#cloud{background:#3b4a78;padding:100px 0;position:relative}
+.puffs{position:absolute;left:0;top:-23px;width:100%;height:24px;background:radial-gradient(circle at 30px 30px,#3b4a78 29px,transparent 30px) 0 0/48px 24px}
+.cab{background:#111735;border:3px solid #0b0f24;border-radius:12px;box-shadow:0 10px 0 #0b0f2466;max-width:520px;margin:auto;padding:18px;text-align:center}
+.tabs{display:flex;gap:8px;justify-content:center;margin-bottom:14px}.tabs [aria-selected=true]{background:var(--acc);color:#111735;border-color:var(--acc)}
+#stage{min-height:390px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+#msg{font:13px var(--mono);color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(4,64px);gap:8px}.grid button{height:64px;font-size:28px;padding:0}
+#snake{background:#0b0f24;max-width:100%;touch-action:none;border:1px solid var(--line)}
+.pad{display:flex;gap:8px}.pad button{width:52px}
+#react{width:100%;height:220px;font:500 24px var(--serif)}
+</style>
+<section id="cloud"><div class="puffs"></div><div class="wrap">
+  <p class="kick">02 — Cloud deck</p>
+  <h2>Take a <em>break.</em></h2>
+  <div class="cab">
+    <div class="tabs" role="tablist"><button role="tab" data-g="snake">Snake</button><button role="tab" data-g="memory">Memory</button><button role="tab" data-g="react">Reflex</button></div>
+    <div id="stage"></div>
+    <p id="msg" role="status"></p>
+  </div>
+</div></section>
+
+<style>
+#summit{padding:110px 0 60px;background:#0b0f24}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 70px}.links a{font:14px var(--mono);text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:12px 18px;background:#0b0f24}.links a:hover{border-color:var(--acc)}
+footer{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font:12px var(--mono);color:var(--mute)}
+</style>
+<section id="summit"><div class="wrap">
+  <p class="kick">03 — Summit</p>
+  <h2>Say <em>hello.</em></h2>
+  <p id="pitch"></p>
+  <div class="links" id="links"></div>
+  <footer><span>© <span id="yr"></span> Udit Thakur</span><a href="#hero">Back to the valley ↑</a></footer>
+</div></section>
+
+<script>
+/* ===== EDIT HERE: everything about Udit ===== */
+const SITE={
+  role:"[Job title] · [City]",
+  about:"[Two or three lines about Udit: what he does, what he cares about, what he is building next.]",
+  experience:[["[Role]","[Company]","[Start – end]","[One achievement, with a number if there is one]"],["[Earlier role]","[Company]","[Start – end]","[What he did there]"]],
+  education:[["[Degree]","[College]","[Years]",""]],
+  skills:["[Skill 1]","[Skill 2]","[Skill 3]","[Skill 4]"],
+  pitch:"[What Udit is open to: roles, collaborations, a chat.]",
+  email:"",   // add an address to show an Email button
+  linkedin:"https://www.linkedin.com/in/udit-thakur/",
+  github:""
+};
+const $=id=>document.getElementById(id);
+function el(tag,text,parent,cls){const e=document.createElement(tag);e.textContent=text;if(text.startsWith('['))e.className='ph';if(cls)e.className=cls;parent.appendChild(e);return e}
+['role','about','pitch'].forEach(k=>{$(k).textContent=SITE[k];if(SITE[k].startsWith('['))$(k).classList.add('ph')});
+for(const [id,list] of [['exp',SITE.experience],['edu',SITE.education]])list.forEach(([a,b,c,d])=>{const box=el('div','',$(id),'item');el('strong',a,box);el('small',b,box);el('small',c,box);if(d)el('p',d,box)});
+SITE.skills.forEach(s=>el('span',s,$('skills')));
+[['LinkedIn',SITE.linkedin],['GitHub',SITE.github],['Email',SITE.email&&'mailto:'+SITE.email]].forEach(([n,u])=>{if(!u)return;const a=el('a',n+' ↗',$('links'));a.href=u;a.target='_blank';a.rel='noopener'});
+if(SITE.email)el('span',SITE.email,$('links'));
+$('yr').textContent=new Date().getFullYear();
+
+/* ===== lake and summit, painted pixel by pixel ===== */
+const cv=$('sky'),x=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,HZ,day=false,t=0,base,stars=[];
+const hex=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));
+const mix=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k);
+const BAYER=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
+const bay=(i,j)=>(BAYER[(j&3)*4+(i&3)]+.5)/16;
+const rnd=n=>{const s=Math.sin(n*127.1+311.7)*43758.5453;return s-Math.floor(s)};
+const noise=v=>{const i=Math.floor(v),f=v-i,u=f*f*(3-2*f);return rnd(i)*(1-u)+rnd(i+1)*u};
+const fbm=v=>noise(v)*.55+noise(v*2.3+7)*.27+noise(v*5.1+3)*.12+noise(v*11+1)*.06;
+const PAL={
+ night:{sky:['#080d1f','#0e1733','#182650','#2c3d6b','#4b5a86'],lit:'#c3d0ee',shade:'#57679c',rock:'#313d66',rockd:'#222b4d',far:'#263459',haze:'#4b5a86',pine:'#122a35',pined:'#0a1a24',rim:'#2b5058',water:'#0b1430',orb:'#f5efd8'},
+ day:{sky:['#5d9fd6','#83bbe2','#acd3e6','#dce3d9','#f8dcb4'],lit:'#fff6e6',shade:'#9fb3da',rock:'#8a7f94',rockd:'#655f7e',far:'#8ea3c4',haze:'#f0ddc4',pine:'#35654f',pined:'#234638',rim:'#6f9a62',water:'#3f6f99',orb:'#fff0b0'}};
+function paint(){
+  const P={};for(const [k,v] of Object.entries(PAL[day?'day':'night']))P[k]=Array.isArray(v)?v.map(hex):hex(v);
+  const img=x.createImageData(W,H),D=img.data;
+  const put=(i,j,c)=>{if(i<0||j<0||i>=W||j>=HZ)return;const o=(j*W+i)*4;D[o]=c[0];D[o+1]=c[1];D[o+2]=c[2];D[o+3]=255};
+  const get=(i,j)=>{const o=(j*W+i)*4;return [D[o],D[o+1],D[o+2]]};
+  /* sky: five bands blended with ordered dithering */
+  for(let j=0;j<HZ;j++){const p=Math.pow(j/HZ,1.2)*4,n=Math.min(3,p|0),f=p-n;for(let i=0;i<W;i++){const step=Math.floor(f*4+bay(i,j))/4;put(i,j,mix(P.sky[n],P.sky[n+1],step))}}
+  /* sun or moon with a soft halo */
+  const ox=Math.round(W*(W<260?.14:.18)),oy=Math.round(H*.13),r=Math.max(6,Math.round(Math.min(W,H)*.032));
+  for(let j=-r*3;j<=r*3;j++)for(let i=-r*3;i<=r*3;i++){const d=Math.hypot(i,j),a=ox+i,b=oy+j;if(a<0||b<0||a>=W)continue;
+    if(d<=r){let c=P.orb;if(!day&&[[-.3,-.2,.26],[.35,.25,.2],[-.1,.5,.14]].some(([u,v,s])=>Math.hypot(i-u*r,j-v*r)<s*r))c=mix(c,P.sky[2],.18);put(a,b,c)}
+    else if(d<r*3){const k=Math.floor((1-(d-r)/(r*2))**2*5+bay(a,b))/5;if(k>0)put(a,b,mix(get(a,b),P.orb,k*.3))}}
+  /* distant range, fading into haze */
+  for(let i=0;i<W;i++){const top=Math.round(HZ-H*.08-fbm(i/34+20)*H*.2);for(let j=top;j<HZ;j++){const k=Math.floor(Math.min(1,(j-top)/(H*.18))*5+bay(i,j))/5;put(i,j,mix(P.far,P.haze,k))}}
+  /* main peak: ridgeline, spurs that catch light from the left, snow cap */
+  const cx=W*(W<260?.56:.6),ph=Math.min(H*.45,W*.62),half=Math.max(ph*1.45,W*.42),apex=HZ-ph;
+  const ridge=i=>{const d=Math.abs(i-cx)/half,s=Math.exp(-((i-(cx-half*.56))**2)/(half*half*.022))*.2;return HZ-ph*Math.max(0,Math.pow(Math.max(0,1-d),1.35)+s)+(fbm(i/13)-.5)*ph*.16*Math.min(1,d*5+.2)};
+  for(let i=0;i<W;i++){const top=Math.round(ridge(i));for(let j=top;j<HZ;j++){
+    const depth=j-apex,spine=cx+(fbm(j/17+5)-.5)*ph*.22,sunny=i<spine;
+    const side=i<spine?-1:1,u=(i-spine)*side-depth*.72,g=fbm(u/9+(side>0?40:0)+fbm(j/11)*1.3);
+    const face=sunny?g>.36:g>.68;
+    const line=apex+ph*(.34+(fbm(i/6+9)-.5)*.34+(g>.55?.16:-.04));
+    const snow=j<line+(bay(i,j)-.5)*5;
+    let c=snow?(face?P.lit:P.shade):(face?P.rock:P.rockd);
+    if(j===top)c=sunny?P.lit:c;
+    const fog=Math.floor(Math.max(0,(j-(HZ-ph*.3))/(ph*.3))*5+bay(i,j))/5;
+    put(i,j,mix(c,P.haze,Math.min(1,fog)*.8))}}
+  /* pine shores */
+  const pine=(px,by,h,c,rim)=>{for(let k=0;k<h;k++){const tier=(k%5)/5,w=Math.round((k/h)*h*.26+tier*2.2);for(let i=-w;i<=w;i++)put(px+i,by-h+k,i<=-w+1&&i<0?rim:c)}};
+  const shore=(c,rim,lift,size,seed,dense)=>{for(let i=0;i<W;i+=dense){const e=Math.abs(i/W-.5)*2,n=rnd(i+seed),h=Math.round(H*size*(.35+e*e*1.1)*(.7+n*.6)),by=Math.round(HZ-lift*H*e*e+rnd(i+seed+1)*2);pine(i+(rnd(i+seed+2)*4|0),by,Math.max(4,h),c,rim);for(let j=by;j<HZ;j++)for(let k=0;k<dense+2;k++)put(i+k,j,c)}};
+  shore(mix(P.pine,P.haze,.38),mix(P.rim,P.haze,.38),.045,.045,3,4);
+  shore(P.pine,P.rim,.018,.062,50,6);
+  shore(P.pined,P.pine,0,.035,90,8);
+  /* lake: mirrored, darkened, broken by ripples */
+  for(let j=HZ;j<H;j++){const d=j-HZ,sy=Math.max(0,HZ-1-Math.round(d*1.15));for(let i=0;i<W;i++){
+    const sx=Math.min(W-1,Math.max(0,i+Math.round(Math.sin(j*.9+i*.04)*(d*.035)))),s=(sy*W+sx)*4;
+    let c=mix([D[s],D[s+1],D[s+2]],P.water,Math.min(.85,.3+d/(H-HZ)*.6));
+    if(rnd(j*31+(i/9|0))>.93&&d>2)c=mix(c,P.sky[4],.22);
+    if(d<1)c=mix(c,P.sky[4],.5);
+    const o=(j*W+i)*4;D[o]=c[0];D[o+1]=c[1];D[o+2]=c[2];D[o+3]=255}}
+  x.putImageData(img,0,0);base=img;
+  stars=day?[]:Array.from({length:14},(_,i)=>[rnd(i+200)*W|0,rnd(i+300)*H*.34|0,i]);
+}
+function R(c,a,b,w=1,h=1){x.fillStyle=c;x.fillRect(a|0,b|0,w,h)}
+function draw(){
+  x.putImageData(base,0,0);
+  stars.forEach(([a,b,i])=>R('rgba(235,240,255,'+(.25+.45*Math.abs(Math.sin(t/14+i*2)))+')',a,b));
+  for(let i=0;i<22;i++){const a=(rnd(i)*W+Math.sin(t/11+i)*4)|0,b=HZ+4+rnd(i+40)*(H-HZ-6);if(Math.sin(t/6+i*1.7)>.3)R(day?'rgba(255,248,220,.75)':'rgba(190,210,255,.45)',a,b,2+(i%3),1)}
+  /* canoe with a lantern */
+  const bx=Math.round(W*(W<260?.34:.4)+Math.sin(t/40)*5),by=Math.round(HZ+(H-HZ)*.42+Math.sin(t/9)*.8),k=day?'#3b2a2a':'#05070f';
+  R(k,bx-9,by,19,1);R(k,bx-7,by+1,15,1);R(k,bx-5,by+2,11,1);R(k,bx-11,by-1,3,1);R(k,bx+9,by-1,3,1);R(k,bx-2,by-5,3,5);R(k,bx-2,by-7,3,2);
+  R(k,bx+6,by-4,1,4);R(day?'#d9573f':'#ffcb6b',bx+5,by-6,3,3);
+  if(!day){R('rgba(255,190,90,.16)',bx+3,by-8,7,7);for(let j=0;j<12;j+=2)R('rgba(255,200,100,'+(.5-j*.035)+')',bx+5+Math.round(Math.sin(t/5+j)),by+4+j,3,1)}
+}
+function size(){const s=cv.clientWidth<700?2:3;W=cv.width=Math.ceil(cv.clientWidth/s);H=cv.height=Math.ceil(cv.clientHeight/s);HZ=Math.round(H*.8);paint();draw()}
+$('mode').onclick=()=>{day=!day;$('mode').textContent=day?'☾ call the moon':'☀ wake the sun';document.querySelector('.title').style.color=day?'#10243c':'';document.querySelector('.title').style.textShadow=day?'none':'';document.querySelector('.title em').style.color=day?'#8a3b12':'';paint();draw()};
+addEventListener('resize',size);size();
+if(!still)setInterval(()=>{if(scrollY<innerHeight){t++;draw()}},100);
+const alt=()=>{const m=document.documentElement.scrollHeight-innerHeight;$('alt').textContent='ALT '+Math.round(scrollY/(m||1)*8849).toLocaleString()+' m'};
+addEventListener('scroll',alt,{passive:true});
+
+/* ===== games ===== */
+const stage=$('stage'),say=s=>$('msg').textContent=s;let timers=[],keys=null;
+const stop=()=>{timers.forEach(i=>{clearInterval(i);clearTimeout(i)});timers=[];keys=null};
+const games={
+  snake(){
+    const c=el('canvas','',stage);c.id='snake';c.width=c.height=300;const g=c.getContext('2d');
+    let s,d,n,f,run=false;
+    const reset=()=>{s=[[7,7],[6,7]];d=n=[1,0];f=[11,7]};
+    const paint=()=>{g.clearRect(0,0,300,300);g.fillStyle='#ffb86b';g.fillRect(f[0]*20+3,f[1]*20+3,14,14);g.fillStyle='#8fd6a4';s.forEach(([a,b])=>g.fillRect(a*20+1,b*20+1,18,18))};
+    const turn=v=>{if(v[0]!==-d[0]||v[1]!==-d[1])n=v;if(!run){run=true;say('Score 0')}};
+    const dirs={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]};
+    const pad=el('div','',stage,'pad');Object.entries(dirs).forEach(([k,v])=>{const b=el('button',{ArrowUp:'↑',ArrowDown:'↓',ArrowLeft:'←',ArrowRight:'→'}[k],pad);b.setAttribute('aria-label',k.slice(5));b.onclick=()=>turn(v)});
+    keys=e=>{const r=c.getBoundingClientRect();if(dirs[e.key]&&r.bottom>0&&r.top<innerHeight){e.preventDefault();turn(dirs[e.key])}};
+    reset();paint();say('Press an arrow to start');
+    timers.push(setInterval(()=>{if(!run)return;d=n;const h=[s[0][0]+d[0],s[0][1]+d[1]];
+      if(h.some(v=>v<0||v>14)||s.slice(0,-1).some(p=>p[0]===h[0]&&p[1]===h[1])){run=false;say('Crashed at '+(s.length-2)+'. Press an arrow to retry');reset();paint();return}
+      s.unshift(h);if(h[0]===f[0]&&h[1]===f[1]){do f=[Math.random()*15|0,Math.random()*15|0];while(s.some(p=>p[0]===f[0]&&p[1]===f[1]));say('Score '+(s.length-2))}else s.pop();paint()},130))
+  },
+  memory(){
+    const icons=['⛰','☾','☀','★','♣','♥','✿','☂'];const deck=[...icons,...icons].map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);
+    const grid=el('div','',stage,'grid');let open=[],moves=0,found=0;say('Find the 8 pairs');
+    deck.forEach(v=>{const b=el('button','',grid);b.setAttribute('aria-label','Hidden card');b.onclick=()=>{if(open.length>1||b.textContent)return;b.textContent=v;b.setAttribute('aria-label',v);open.push(b);if(open.length<2)return;moves++;
+      if(open[0].textContent===v){open=[];found++;say(found===8?'Solved in '+moves+' moves':'Moves '+moves)}else{say('Moves '+moves);timers.push(setTimeout(()=>{open.forEach(o=>{o.textContent='';o.setAttribute('aria-label','Hidden card')});open=[]},700))}}})
+  },
+  react(){
+    const b=el('button','Tap to start',stage);b.id='react';let state=0,t0,id;say('Tap again as soon as it turns orange');
+    b.onclick=()=>{if(state===0){state=1;b.textContent='Wait…';id=setTimeout(()=>{state=2;t0=performance.now();b.textContent='NOW';b.style.background='#ffb86b';b.style.color='#111735'},1200+Math.random()*2500);timers.push(id)}
+      else{clearTimeout(id);b.textContent=state===1?'Too soon. Tap to retry':Math.round(performance.now()-t0)+' ms. Tap to retry';b.style.background=b.style.color='';state=0}}
+  }
+};
+function play(n){stop();stage.textContent='';document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-selected',b.dataset.g===n));games[n]()}
+document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>play(b.dataset.g));
+addEventListener('keydown',e=>keys&&keys(e));
+play('snake');
+</script>
+</body>
+</html>
